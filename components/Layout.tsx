@@ -14,13 +14,12 @@ const Layout: React.FC<LayoutProps> = ({ children, user, onLogout }) => {
       <header className="bg-nmims-red text-white py-4 shadow-md">
         <div className="container mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center gap-4">
-            {/* NMIMS Logo */}
-            <div className="bg-white p-1.5 rounded-md shadow-sm">
-              <img 
-                src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/Narsee_Monjee_Institute_of_Management_Studies_Logo.svg/300px-Narsee_Monjee_Institute_of_Management_Studies_Logo.svg.png" 
-                alt="NMIMS Logo" 
-                className="h-16 w-auto"
-              />
+            {/* NMIMS Text Logo */}
+            <div className="bg-white px-3 py-2 rounded shadow-sm flex flex-col items-center justify-center border border-gray-200">
+              <span className="font-cinzel font-bold text-2xl leading-none text-black tracking-widest">
+                NMIMS
+              </span>
+              <div className="w-full h-1.5 bg-nmims-red mt-1"></div>
             </div>
             <h1 className="text-xl md:text-2xl font-bold tracking-wide font-cinzel text-white leading-tight">
               NMIMS Leave Application Portal
